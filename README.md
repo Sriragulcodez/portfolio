@@ -1,2 +1,0 @@
-# portfolio
-AN WEBSITE TO KNOW ABOUT ME .
